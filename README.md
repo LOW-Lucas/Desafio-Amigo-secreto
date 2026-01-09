@@ -1,6 +1,6 @@
 <h1 align="center"> # Desafio-Amigo-secreto #</h1>
 
-## Descrição do desafio.
+## Descrição do desafio
 
 ### Neste desafio, foi desenvolvido uma aplicação que permita aos usuários inserir nomes de amigos em uma lista para, em seguida, realizar um sorteio aleatório e determinar quem é o "amigo secreto".
 
